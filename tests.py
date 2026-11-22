@@ -5,22 +5,22 @@ import square
 
 class CircleTestCase(unittest.TestCase):
     def test_radius_small_area(self):
-        self.assertAlmostEqual(circle.area(3), 28.26)
+        self.assertAlmostEqual(circle.area(3), 28.274333882308138)
 
     def test_radius_zero_area(self):
         self.assertEqual(circle.area(0), 0)
 
     def test_radius_big_area(self):
-        self.assertAlmostEqual(circle.area(12312492194), 476016037045756331617,04)
+        self.assertAlmostEqual(circle.area(12312492194), 4.762574792910429e20)
 
     def test_radius_small_perimeter(self):
-        self.assertAlmostEqual(circle.perimeter(4), 25,12)
+        self.assertAlmostEqual(circle.perimeter(4), 25.132741228718345)
 
     def test_radius_zero_perimeter(self):
         self.assertEqual(circle.perimeter(0), 0)
 
     def test_radius_big_perimeter(self):
-        self.assertAlmostEqual(circle.perimeter(8719918), 54761085,04)
+        self.assertAlmostEqual(circle.perimeter(8719918), 54788860.6574108)
 
 class SquareTestCase(unittest.TestCase):
     def test_side_small_area(self):
@@ -30,7 +30,7 @@ class SquareTestCase(unittest.TestCase):
         self.assertEqual(square.area(0), 0)
 
     def test_side_big_area(self):
-        self.assertEqual(square.area(5712), 1064517474779136)
+        self.assertEqual(square.area(571241), 326316280081)
 
     def test_side_small_perimeter(self):
         self.assertEqual(square.perimeter(8), 32)
